@@ -1,21 +1,51 @@
 # Privacy Policy - Canal Studio
 
-Last updated: December 11, 2026
+Last updated: December 12, 2026
 
-Canal Studio is a private tool used only by the owner of the YouTube channels Whispered Files and Desconfia! to manage those two channels. It is not offered to the public.
+## Who we are
 
-What it does with YouTube data: through the YouTube API Services, Canal Studio uploads and schedules videos made by the channel owner, reads public statistics of those videos (views and likes), reads comments left on those videos and posts polite replies on behalf of the channel.
+Canal Studio is a private tool used only by the owner of the YouTube channels Whispered Files and Desconfia! to publish and manage the videos of those two channels. It is not offered to the public and has no other users.
 
-What it stores: only the access authorization of the channel owner and the statistics of the channel's own videos, kept on the owner's own computer. Comment text is used only to write a reply and is not sold, shared or used for any other purpose. No personal data of viewers is collected, sold or shared with third parties.
+## Use of YouTube API Services
 
-By using this tool you are also subject to the YouTube Terms of Service (https://www.youtube.com/t/terms) and the Google Privacy Policy (https://policies.google.com/privacy).
+Canal Studio uses the YouTube API Services. By using Canal Studio you agree to be bound by the YouTube Terms of Service: https://www.youtube.com/t/terms
 
-You can remove the access of Canal Studio at any time at https://myaccount.google.com/permissions. Stored data is deleted within 30 days after access is removed.
+The Google Privacy Policy also applies: http://www.google.com/policies/privacy
 
-Contact: through the About page of the Whispered Files channel on YouTube.
+## What information we access and why
 
----
+With the channel owner's consent (Google sign-in, OAuth 2.0), Canal Studio:
 
-# Politica de Privacidade - Canal Studio (portugues)
+- uploads videos made by the channel owner to her own channels, with title, description, tags and thumbnail;
+- - reads public statistics of those videos (views, likes and comment counts) to show the owner how her videos are performing;
+  - - reads comments left on the owner's own videos and posts short, polite replies on behalf of the channel.
+   
+    - We do not access any other YouTube channel, any viewer's private data, or any data outside the owner's own channels.
+   
+    - ## What we store, where, and for how long
+   
+    - - The access authorization (OAuth token) is stored only on the channel owner's own computer, for as long as the owner keeps Canal Studio connected.
+      - - Video statistics are stored on the owner's computer and refreshed regularly; we check at least every 30 days that access is still authorized.
+        - - Comment text is used only to write a reply and is not kept for more than 30 days.
+          - - No data is sold, shared with third parties, or used for advertising.
+           
+            - ## Cookies, devices and third parties
+           
+            - Canal Studio does not use cookies, does not show ads, and does not let third parties serve content. It runs on the owner's own computer.
+           
+            - ## How to revoke access and delete data
+           
+            - You can revoke Canal Studio's access at any time at the Google security settings page: https://security.google.com/settings/security/permissions
+           
+            - When access is revoked, Canal Studio stops all access and the stored data related to that account is deleted within 7 days.
+           
+            - ## Contact
+           
+            - For privacy questions or complaints, open an issue at https://github.com/sheilasvms-ai/sheilasvms-ai.github.io/issues or contact the channel owner through the About page of the Whispered Files channel on YouTube.
+           
+            - ---
 
-O Canal Studio e uma ferramenta particular, usada apenas pela dona dos canais Whispered Files e Desconfia! para administrar esses dois canais. Ele envia e agenda os videos do canal, le as estatisticas publicas desses videos, le os comentarios e responde com educacao. Nenhum dado pessoal de espectadores e vendido ou compartilhado. O acesso pode ser removido a qualquer momento em https://myaccount.google.com/permissions.
+            # Politica de Privacidade - Canal Studio (portugues)
+
+            O Canal Studio e uma ferramenta particular, usada apenas pela dona dos canais Whispered Files e Desconfia! para administrar esses dois canais. Ele usa os servicos de API do YouTube (Termos do YouTube: https://www.youtube.com/t/terms ; Politica de Privacidade do Google: http://www.google.com/policies/privacy). Com o consentimento da dona do canal, ele envia os videos do canal, le as estatisticas publicas desses videos, le os comentarios e responde com educacao. Nada e vendido ou compartilhado. O acesso pode ser removido a qualquer momento em https://security.google.com/settings/security/permissions e os dados ligados a conta sao apagados em ate 7 dias.
+            
